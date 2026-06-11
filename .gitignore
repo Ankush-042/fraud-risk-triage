@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+
+data/raw/creditcard.csv
+data/processed/*.csv
+models/*.joblib
+models/*.json
+reports/*.json
+reports/*.html
+reports/*.png
+streamlit-*.log
+
+.DS_Store
+Thumbs.db
